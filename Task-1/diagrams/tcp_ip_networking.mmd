@@ -1,0 +1,6 @@
+flowchart LR
+    A["Host A<br/>192.168.1.10"] --> B["Network Switch / Router"]
+    B --> C["Host B<br/>192.168.1.20"]
+    A -.-> D["TCP / UDP"]
+    D -.-> E["IP Addressing"]
+    E -.-> B
